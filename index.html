@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árboles Binarios - Estructuras No Lineales</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>Estructuras No Lineales: Árboles</h1>
+            <p>Universidad de Cundinamarca - Programa de Ingeniería</p>
+            <p class="students">Demostración Funcional de Árbol Binario de Búsqueda</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="controls glass-panel">
+            <div class="input-group">
+                <input type="number" id="nodeValue" placeholder="Valor numérico">
+                <button id="insertBtn" class="btn primary">Insertar Nodo</button>
+            </div>
+            <div class="input-group">
+                <input type="number" id="searchValue" placeholder="Buscar nodo">
+                <button id="searchBtn" class="btn secondary">Buscar</button>
+            </div>
+            <div class="action-buttons">
+                <button id="inorderBtn" class="btn outline">Inorden</button>
+                <button id="preorderBtn" class="btn outline">Preorden</button>
+                <button id="postorderBtn" class="btn outline">Postorden</button>
+                <button id="clearBtn" class="btn danger">Limpiar Árbol</button>
+            </div>
+        </section>
+
+        <section class="results glass-panel">
+            <h2>Resultados de Recorrido / Búsqueda</h2>
+            <div id="resultOutput" class="result-box">
+                Inserta nodos o selecciona un recorrido para ver la animación...
+            </div>
+        </section>
+
+        <section class="visualization glass-panel">
+            <h2>Visualización Dinámica del Árbol</h2>
+            <div id="treeContainer" class="tree-container">
+                <!-- El árbol se dibujará aquí dinámicamente -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
